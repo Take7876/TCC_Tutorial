@@ -1,0 +1,18 @@
+# Python依存関係
+MDAnalysis>=2.7.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# データ処理と機械学習
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# プログレスバー表示
+tqdm>=4.65.0
+
+# MD計算用サンプルデータ
+MDAnalysisTests>=2.7.0
+
+# FFT based MSD 計算
+tidynamics>=1.0.0
